@@ -11,7 +11,14 @@ Na divisão inteira `17 ÷ 5`:
 - **Quociente**: `3`, o resultado inteiro da divisão.
 - **Resto**: `2`, o que sobra depois de formar 3 grupos de 5.
 
-Esses termos se relacionam por `dividendo = divisor × quociente + resto`: `17 = 5 × 3 + 2`. Na divisão inteira com resto não negativo, o resto é menor que o valor absoluto do divisor. Quando o resto é zero, a divisão é exata. Se continuarmos a divisão usando casas decimais, `17 ÷ 5 = 3,4`.
+Esses termos se relacionam por `dividendo = divisor × quociente + resto`: `17 = 5 × 3 + 2`. Na divisão inteira com resto não negativo, o resto é menor que o valor absoluto do divisor. Quando o resto é zero, a divisão é exata. Um resto diferente de zero não significa necessariamente que o quociente seja decimal: podemos continuar a divisão e transformar o resto em casas decimais. Se pararmos em uma quantidade limitada de casas, pode sobrar um resto decimal.
+
+Mais exemplos:
+
+- `23 ÷ 4 = 5`, com resto `3`: `23 = 4 × 5 + 3`.
+- `24 ÷ 6 = 4`, com resto `0`: `24 = 6 × 4 + 0`, então a divisão é exata.
+- Em `17 ÷ 5`, o quociente inteiro é `3` e o resto é `2`: `17 = 5 × 3 + 2`. Continuando a divisão, `2 ÷ 5 = 0,4`, então `17 ÷ 5 = 3,4` e o resto passa a ser `0`: `17 = 5 × 3,4 + 0`.
+- Em `10 ÷ 3`, parando em uma casa decimal, o quociente aproximado é `3,3` e sobra `0,1`: `10 = 3 × 3,3 + 0,1`. Se continuarmos a divisão, as casas decimais continuam.
 
 ## Divisão com casas decimais
 

@@ -23,15 +23,7 @@ Analogia: o MDC encontra o maior tamanho de peça que permite cortar duas fitas 
 
 ## Algoritmo de Euclides
 
-O algoritmo de Euclides também pode ser feito por subtrações: subtraímos o menor número do maior e repetimos com o resultado. Por exemplo, para `MDC(100, 90)`:
-
-```text
-(100, 90) → (90, 10) → (80, 10) → (70, 10) → (60, 10)
-         → (50, 10) → (40, 10) → (30, 10) → (20, 10)
-         → (10, 10) → (10, 0)
-```
-
-Cada par mostra os números que ainda estamos comparando. Por exemplo, `(100, 90) → (90, 10)` porque `100 - 90 = 10`; depois `(90, 10) → (80, 10)` porque `90 - 10 = 80`. Quando chegamos a `(10, 0)`, o último número diferente de zero é o MDC: `MDC(100, 90) = 10`. Subtrair um número do outro preserva os divisores comuns.
+O algoritmo completo está em [Algoritmo de Euclides](05a-euclides.md).
 
 ## Fatorando o MDC: os quocientes são coprimos
 
