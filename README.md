@@ -8,13 +8,18 @@ O estudo começa pelos fundamentos, em pequenas etapas. Cada assunto tem uma exp
 2. [Subtração](docs/basicos/02-subtracao.md)
 3. [Multiplicação](docs/basicos/03-multiplicacao.md)
 4. [Divisão e raízes](docs/basicos/04-divisao-e-raizes.md)
-5. [MDC e MMC](docs/basicos/05-mdc-e-mmc.md)
-6. [Grandezas proporcionais](docs/basicos/06-grandezas-proporcionais.md)
+   - [Teorema Fundamental da Aritmética](docs/basicos/04a-teorema-fundamental-da-aritmetica.md)
+   - [Soma dos divisores](docs/basicos/04b-soma-dos-divisores.md)
+5. [Máximo Divisor Comum (MDC)](docs/basicos/05-mdc.md)
+6. [Mínimo Múltiplo Comum (MMC)](docs/basicos/06-mmc.md)
+7. [Relação entre MDC e MMC](docs/basicos/07a-identidade-mdc-mmc.md)
+   - [Algoritmo de Euclides](docs/basicos/07b-euclides.md)
+8. [Grandezas proporcionais](docs/basicos/08-grandezas-proporcionais.md)
 
 ## Organização
 
 - `docs/`: conteúdo separado por assunto.
-- `src/main/java/`: classes Java, numeradas na ordem dos assuntos.
+- `src/main/java/`: classes Java dos cálculos.
 - `src/test/java/`: testes das classes.
 - `python/`: espaço separado para experiências em Python, como gráficos.
 

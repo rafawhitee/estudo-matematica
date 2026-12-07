@@ -1,4 +1,4 @@
-# 6. Grandezas diretamente e inversamente proporcionais
+# 8. Grandezas diretamente e inversamente proporcionais
 
 Grandezas são diretamente proporcionais quando crescem ou diminuem na mesma razão. São inversamente proporcionais quando, mantendo a situação comparável, o aumento de uma corresponde à diminuição da outra.
 

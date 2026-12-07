@@ -1,4 +1,4 @@
-# 5a. Algoritmo de Euclides
+# 7b. Algoritmo de Euclides
 
 O algoritmo de Euclides calcula o MDC repetindo operações com os números dados até chegar a um resto ou uma diferença igual a zero.
 
