@@ -1,4 +1,4 @@
-# 7b. Algoritmo de Euclides
+# 5a. Algoritmo de Euclides
 
 O algoritmo de Euclides calcula o MDC repetindo operações com os números dados até chegar a um resto ou uma diferença igual a zero.
 
@@ -57,55 +57,6 @@ Subtraindo o menor número do maior em cada passo:
 
 Logo, `MDC(48, 18) = 6`.
 
-## Método das divisões sucessivas
-
-Também podemos dividir o número maior pelo menor e substituir o par pelo divisor e pelo resto. Repetimos até o resto ser zero:
-
-```text
-(a, b) → (b, resto da divisão de a por b)
-```
-
-O último divisor encontrado, isto é, o último resto diferente de zero, é o MDC.
-
-### Exemplo 3: MDC(100, 90)
-
-```text
-100 ÷ 90 = 1, resto 10
- 90 ÷ 10 = 9, resto 0
-```
-
-Como o primeiro resto não nulo é `10`, temos `MDC(100, 90) = 10`.
-
-Em forma de pares:
-
-```text
-(100, 90) → (90, 10) → (10, 0)
-```
-
-### Exemplo 4: MDC(48, 18)
-
-```text
-48 ÷ 18 = 2, resto 12
-18 ÷ 12 = 1, resto 6
-12 ÷ 6 = 2, resto 0
-```
-
-Em forma de pares:
-
-```text
-(48, 18) → (18, 12) → (12, 6) → (6, 0)
-```
-
-O último resto diferente de zero é `6`, portanto `MDC(48, 18) = 6`.
-
 ## Por que o algoritmo funciona
 
 Se dois números têm um divisor comum, esse divisor também divide a diferença entre eles. Assim, substituindo o par `(a, b)` por `(b, a - b)`, não perdemos o maior divisor comum.
-
-No método das divisões, usamos a mesma ideia com a divisão inteira:
-
-```text
-a = b * quociente + resto
-```
-
-Qualquer divisor comum de `a` e `b` também divide o resto. Quando o resto chega a zero, o divisor usado naquele passo é o MDC.
