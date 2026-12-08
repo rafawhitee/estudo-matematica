@@ -1,6 +1,6 @@
 # 9. Regra de três simples
 
-A regra de três simples encontra um valor desconhecido quando duas grandezas estão relacionadas e conhecemos três valores. Antes de calcular, precisamos decidir se as grandezas são diretamente ou inversamente proporcionais. Veja [grandezas proporcionais](08-grandezas-proporcionais.md).
+A regra de três simples encontra um valor desconhecido quando duas grandezas estão relacionadas e conhecemos três valores. Antes de calcular, precisamos decidir se as grandezas são diretamente ou inversamente proporcionais. Veja [razão e proporção](08-razao-e-proporcao.md).
 
 ## Grandezas diretamente proporcionais
 

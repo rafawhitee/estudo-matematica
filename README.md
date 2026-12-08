@@ -15,7 +15,7 @@ O estudo começa pelos fundamentos, em pequenas etapas. Cada assunto tem uma exp
 6. [Mínimo Múltiplo Comum (MMC)](docs/basicos/06-mmc.md)
    - [Frações com denominadores diferentes](docs/basicos/06a-fracoes-com-denominadores-diferentes.md)
 7. [Relação entre MDC e MMC](docs/basicos/07a-identidade-mdc-mmc.md)
-8. [Grandezas proporcionais](docs/basicos/08-grandezas-proporcionais.md)
+8. [Razão e proporção](docs/basicos/08-razao-e-proporcao.md)
 9. [Regra de três simples](docs/basicos/09-regra-de-tres-simples.md)
    - [Regra de três composta](docs/basicos/09a-regra-de-tres-composta.md)
 10. [Porcentagem](docs/basicos/10-porcentagem.md)
