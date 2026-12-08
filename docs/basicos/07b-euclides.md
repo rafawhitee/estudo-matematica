@@ -6,6 +6,14 @@ O algoritmo de Euclides calcula o MDC repetindo operações com os números dado
 
 Subtraímos o menor número do maior e repetimos com o resultado. Por exemplo, para `MDC(100, 90)`:
 
+### Exemplo com duas cordas
+
+Imagine duas cordas, uma de `8` metros e outra de `6` metros. O maior tamanho de pedaço que corta as duas sem sobras é o MDC. Como `8 - 6 = 2`, qualquer tamanho que divide as duas cordas também divide a diferença de `2` metros. Por isso, podemos trocar o par `(8, 6)` por `(6, 2)` sem alterar os divisores comuns:
+
+![Duas cordas de 8 m e 6 m; a diferença entre elas mede 2 m, e ambas podem ser cortadas em pedaços de 2 m.](../../images/algoritmo_euclides_01.png)
+
+Assim, `MDC(8, 6) = MDC(6, 8 - 6) = MDC(6, 2) = 2`.
+
 ```text
 (100, 90) → (90, 10) → (80, 10) → (70, 10) → (60, 10)
          → (50, 10) → (40, 10) → (30, 10) → (20, 10)
