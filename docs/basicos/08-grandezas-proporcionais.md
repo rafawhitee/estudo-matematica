@@ -28,6 +28,8 @@ O produto permanece constante: `x₁ × y₁ = x₂ × y₂`; portanto, `y₂ = 
 
 Antes de montar uma regra de três, decida se as grandezas são diretas ou inversas. Mais velocidade para uma distância fixa significa menos tempo (inversa); mais distância no mesmo ritmo significa mais tempo (direta). Usar a relação errada dá uma resposta numericamente plausível, mas com sentido físico errado.
 
+Veja exemplos de aplicação na [regra de três simples](09-regra-de-tres-simples.md) e na [regra de três composta](09a-regra-de-tres-composta.md).
+
 ## Código
 
 `_06Proporcionalidade` resolve os dois modelos a partir de um par conhecido e um novo valor. A escala define quantas casas decimais serão devolvidas.

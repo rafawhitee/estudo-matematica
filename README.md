@@ -16,6 +16,10 @@ O estudo começa pelos fundamentos, em pequenas etapas. Cada assunto tem uma exp
 7. [Relação entre MDC e MMC](docs/basicos/07a-identidade-mdc-mmc.md)
    - [Algoritmo de Euclides](docs/basicos/07b-euclides.md)
 8. [Grandezas proporcionais](docs/basicos/08-grandezas-proporcionais.md)
+9. [Regra de três simples](docs/basicos/09-regra-de-tres-simples.md)
+   - [Regra de três composta](docs/basicos/09a-regra-de-tres-composta.md)
+10. [Porcentagem](docs/basicos/10-porcentagem.md)
+11. [Conjuntos numéricos](docs/basicos/11-conjuntos-numericos.md)
 
 ## Organização
 
