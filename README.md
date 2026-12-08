@@ -12,6 +12,7 @@ O estudo começa pelos fundamentos, em pequenas etapas. Cada assunto tem uma exp
    - [Soma dos divisores](docs/basicos/04b-soma-dos-divisores.md)
 5. [Máximo Divisor Comum (MDC)](docs/basicos/05-mdc.md)
 6. [Mínimo Múltiplo Comum (MMC)](docs/basicos/06-mmc.md)
+   - [Frações com denominadores diferentes](docs/basicos/06a-fracoes-com-denominadores-diferentes.md)
 7. [Relação entre MDC e MMC](docs/basicos/07a-identidade-mdc-mmc.md)
    - [Algoritmo de Euclides](docs/basicos/07b-euclides.md)
 8. [Grandezas proporcionais](docs/basicos/08-grandezas-proporcionais.md)

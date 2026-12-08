@@ -23,6 +23,8 @@ MMC(12, 18) = 2² × 3² = 36
 
 O resultado é divisível pelos dois números: `36 = 12 × 3` e `36 = 18 × 2`.
 
+O MMC também ajuda a somar ou subtrair frações com denominadores diferentes: usamos um múltiplo comum para escrever as frações com partes do mesmo tamanho. Veja [como somar frações com denominadores diferentes](06a-fracoes-com-denominadores-diferentes.md).
+
 ## Problemas de ciclos
 
 O MMC ajuda a descobrir quando eventos que se repetem em intervalos diferentes voltarão a acontecer juntos. Dois alarmes que tocam a cada 12 e 18 minutos, por exemplo, voltarão a tocar juntos após `MMC(12, 18) = 36` minutos.
