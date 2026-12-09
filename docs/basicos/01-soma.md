@@ -2,6 +2,10 @@
 
 A soma reúne quantidades. Se você tem 23 figurinhas e ganha mais 14, juntar os grupos é somar: `23 + 14 = 37`.
 
+![Símbolos das operações matemáticas básicas](https://s4.static.brasilescola.uol.com.br/be/2023/02/sinal-de-mais-menos-vezes-e-divisao-as-quatro-operacoes-matematicas-basicas-em-blocos-de-madeira-coloridos.jpg)
+
+_Imagem: [Brasil Escola](https://brasilescola.uol.com.br/matematica/operacoes-matematicas-basicas.htm)._
+
 ## Alinhe as casas
 
 O sinal de igual separa valores que representam a mesma ordem. Ao armar a conta, alinhe unidades com unidades, dezenas com dezenas e centenas com centenas. Com decimais, alinhe também a vírgula: décimos ficam sob décimos, centésimos sob centésimos.

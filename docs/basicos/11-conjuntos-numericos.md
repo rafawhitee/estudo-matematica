@@ -55,4 +55,8 @@ As inclusões entre os conjuntos são:
 ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ
 ```
 
+![Representação visual da relação entre os conjuntos numéricos](https://s3.static.brasilescola.uol.com.br/be/2020/05/conjunto-dos-numeros-reais.jpeg)
+
+_Imagem: [Brasil Escola](https://brasilescola.uol.com.br/matematica/conjuntos-numericos.htm)._
+
 Todo número natural também é inteiro, racional e real. Já `√2` é real e irracional, mas não é racional.

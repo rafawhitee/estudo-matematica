@@ -2,6 +2,10 @@
 
 Subtrair é retirar uma quantidade ou comparar duas quantidades. Se havia 52 reais e foram gastos 28, restam `52 - 28 = 24` reais.
 
+![Símbolos das operações matemáticas básicas](https://s4.static.brasilescola.uol.com.br/be/2023/02/sinal-de-mais-menos-vezes-e-divisao-as-quatro-operacoes-matematicas-basicas-em-blocos-de-madeira-coloridos.jpg)
+
+_Imagem: [Brasil Escola](https://brasilescola.uol.com.br/matematica/operacoes-matematicas-basicas.htm)._
+
 ## Alinhe as casas e reagrupa quando necessário
 
 Ao armar uma subtração, alinhe unidades com unidades, dezenas com dezenas e, nos decimais, vírgula com vírgula.

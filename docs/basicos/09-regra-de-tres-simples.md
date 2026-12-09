@@ -6,6 +6,18 @@ A regra de três simples encontra um valor desconhecido quando duas grandezas es
 
 Se uma grandeza aumenta e a outra aumenta na mesma proporção, elas são diretamente proporcionais. Nesse caso, podemos multiplicar em cruz.
 
+```text
+Fórmula geral:
+a₁ → b₁
+a₂ → x
+
+x = (b₁ × a₂) ÷ a₁
+```
+
+![Exemplo visual de regra de três diretamente proporcional](https://s1.static.brasilescola.uol.com.br/be/2021/01/2-resolucaodp.jpg)
+
+_Imagem: [Brasil Escola](https://brasilescola.uol.com.br/matematica/regra-tres-simples.htm)._
+
 **Exemplo:** 3 cadernos custam R$ 24. Quanto custam 5 cadernos, mantendo o mesmo preço por unidade?
 
 ```text
@@ -24,6 +36,18 @@ Se uma grandeza aumenta enquanto a outra diminui na mesma proporção, elas são
 **Exemplo:** 4 pessoas fazem um trabalho em 6 dias. Em quantos dias 8 pessoas fariam o mesmo trabalho, mantendo o mesmo ritmo?
 
 Mais pessoas significam menos dias, então a relação é inversa:
+
+```text
+Fórmula geral:
+a₁ × b₁ = a₂ × x
+x = (a₁ × b₁) ÷ a₂
+```
+
+![Exemplo visual de regra de três inversamente proporcional](https://s2.static.brasilescola.uol.com.br/be/2021/01/4-exemploip.jpg)
+
+_Imagem: [Brasil Escola](https://brasilescola.uol.com.br/matematica/regra-tres-simples.htm)._
+
+No exemplo:
 
 ```text
 4 pessoas × 6 dias = 8 pessoas × x dias

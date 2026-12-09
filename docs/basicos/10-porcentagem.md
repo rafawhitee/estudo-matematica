@@ -10,6 +10,10 @@ Porcentagem significa “por cem”. Assim, `p%` corresponde à fração `p/100`
 15% de 240 = (15/100) × 240 = 36
 ```
 
+![Ilustração do cálculo de porcentagem](https://s5.static.brasilescola.uol.com.br/be/2020/02/porcentagem-caso-geral.jpeg)
+
+_Imagem: [Brasil Escola](https://brasilescola.uol.com.br/matematica/porcentagem.htm)._
+
 Logo, `15%` de `240` é `36`.
 
 ## Descobrindo que porcentagem uma parte representa

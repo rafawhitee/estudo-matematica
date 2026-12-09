@@ -2,6 +2,10 @@
 
 Multiplicar pode ser entendido como somar grupos iguais. Se cada caixa contém 24 lápis e há 13 caixas, temos `24 × 13 = 24 × (10 + 3) = 240 + 72 = 312` lápis.
 
+![Símbolos das operações matemáticas básicas](https://s4.static.brasilescola.uol.com.br/be/2023/02/sinal-de-mais-menos-vezes-e-divisao-as-quatro-operacoes-matematicas-basicas-em-blocos-de-madeira-coloridos.jpg)
+
+_Imagem: [Brasil Escola](https://brasilescola.uol.com.br/matematica/operacoes-matematicas-basicas.htm)._
+
 ## Casas e decimais
 
 Na conta armada, cada algarismo do segundo fator multiplica o primeiro. O resultado da dezena fica deslocado uma casa para a esquerda, pois representa grupos de dez.

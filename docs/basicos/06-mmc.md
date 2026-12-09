@@ -21,6 +21,10 @@ Por exemplo, `12 = 2² × 3` e `18 = 2 × 3²`. Escolhemos `2²` e `3²`, então
 MMC(12, 18) = 2² × 3² = 36
 ```
 
+![Ilustração de cálculo do mínimo múltiplo comum](https://s4.static.brasilescola.uol.com.br/be/2021/08/algoritmo-mmc-ultima-divisao.jpg)
+
+_Imagem: [Brasil Escola](https://brasilescola.uol.com.br/matematica/minimo-multiplo-comum-mmc.htm)._
+
 O resultado é divisível pelos dois números: `36 = 12 × 3` e `36 = 18 × 2`.
 
 O MMC também ajuda a somar ou subtrair frações com denominadores diferentes: usamos um múltiplo comum para escrever as frações com partes do mesmo tamanho. Veja [como somar frações com denominadores diferentes](06a-fracoes-com-denominadores-diferentes.md).

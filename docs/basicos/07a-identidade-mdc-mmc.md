@@ -12,6 +12,10 @@ Assim, conhecendo o MDC, podemos encontrar o MMC dividindo o produto dos número
 MMC(a, b) = |a × b| ÷ MDC(a, b)
 ```
 
+![Ilustração do cálculo de MDC e MMC](https://s1.static.brasilescola.uol.com.br/be/conteudo/images/existe-um-metodo-pratico-para-calculo-mmc-mdc-5924119b0a1ce.jpg)
+
+_Imagem: [Brasil Escola](https://brasilescola.uol.com.br/matematica/calculo-mmc-mdc.htm)._
+
 Por exemplo, se `a = 12` e `b = 18`, então `MDC(12, 18) = 6`. Logo:
 
 ```text

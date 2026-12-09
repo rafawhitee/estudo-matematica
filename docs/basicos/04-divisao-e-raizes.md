@@ -53,6 +53,10 @@ Uma fórmula que permite aproximar a raiz quadrada de qualquer número positivo 
 
 `x_(n+1) = (x_n + N/x_n) ÷ 2`
 
+![Ilustração da raiz quadrada](https://s2.static.brasilescola.uol.com.br/img/2019/10/Defini%C3%A7%C3%A3o%20de%20raiz%20quadrada.jpeg)
+
+_Imagem: [Brasil Escola](https://brasilescola.uol.com.br/matematica/calculo-raiz-quadrada.htm)._
+
 Aqui, `N` é o número cuja raiz queremos encontrar e `x_n` é uma estimativa atual. Começamos com um palpite positivo e repetimos a fórmula; cada resultado costuma ficar mais perto da raiz. Por exemplo, para `√10`, começando com `x_0 = 3`:
 
 - `x_1 = (3 + 10/3) ÷ 2 ≈ 3,1666667`

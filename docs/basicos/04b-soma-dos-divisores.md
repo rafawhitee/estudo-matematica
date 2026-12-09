@@ -2,6 +2,10 @@
 
 A fatoração em primos também permite somar todos os divisores positivos de um número sem precisar listar cada um. A ideia é escolher, para cada primo da fatoração, todos os expoentes possíveis e somar os valores correspondentes.
 
+![Exemplo visual de múltiplos e divisores](https://s3.static.brasilescola.uol.com.br/be/2020/02/1-divisores.jpg)
+
+_Imagem: [Brasil Escola](https://brasilescola.uol.com.br/matematica/multiplos-divisores.htm)._
+
 Se
 
 ```text

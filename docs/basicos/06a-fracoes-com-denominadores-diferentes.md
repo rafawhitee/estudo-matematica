@@ -13,6 +13,10 @@ O MMC de `3` e `2` é `6`. Transformamos cada fração em uma fração equivalen
 1/2 = (1 × 3)/(2 × 3) = 3/6
 ```
 
+![Ilustração de frações equivalentes](https://s3.static.brasilescola.uol.com.br/be/2022/06/fracoes-equivalentes.jpg)
+
+_Imagem: [Brasil Escola](https://brasilescola.uol.com.br/matematica/fracao.htm)._
+
 Agora as partes têm o mesmo tamanho, então somamos os numeradores e mantemos o denominador:
 
 ```text

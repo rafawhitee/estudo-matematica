@@ -38,6 +38,10 @@ Em uma proporção, o produto dos extremos é igual ao produto dos meios:
 a/b = c/d  =>  a × d = b × c
 ```
 
+![Ilustração da propriedade fundamental da proporção](https://s3.static.brasilescola.uol.com.br/be/2020/02/proporcao-propriedade1-2.jpeg)
+
+_Imagem: [Brasil Escola](https://brasilescola.uol.com.br/matematica/proporcao.htm)._
+
 Por exemplo:
 
 ```text

@@ -11,6 +11,10 @@ Divisores positivos de `30`: `1, 2, 3, 5, 6, 10, 15, 30`.
 
 Os divisores comuns são `1, 2, 3` e `6`; o maior deles é `6`. Portanto, `MDC(18, 30) = 6`.
 
+![Ilustração de máximo divisor comum](https://s4.static.brasilescola.uol.com.br/be/2021/08/maximo-divisor-comum.jpg)
+
+_Imagem: [Brasil Escola](https://brasilescola.uol.com.br/matematica/maximo-divisor-comum.htm)._
+
 Uma analogia: o MDC encontra o maior tamanho de peça que permite cortar duas fitas em pedaços iguais, sem sobras.
 
 ## Fatorando o MDC: quocientes coprimos

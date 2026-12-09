@@ -20,6 +20,10 @@ x = (4 × 6 × 15) ÷ (6 × 5)
 x = 12 dias
 ```
 
+![Exemplo visual de regra de três composta](https://s4.static.brasilescola.uol.com.br/be/2021/03/3-resolucao-exemplo.jpg)
+
+_Imagem: [Brasil Escola](https://brasilescola.uol.com.br/matematica/regra-tres-composta.htm)._
+
 O resultado também pode ser interpretado comparando cada grandeza com o prazo:
 
 - Mais pessoas reduzem o número de dias: relação inversa, fator `4/6`.

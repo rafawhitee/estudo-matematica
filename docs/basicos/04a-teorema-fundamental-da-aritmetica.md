@@ -9,6 +9,10 @@ Por exemplo:
     = 2³ × 3² × 5
 ```
 
+![Exemplo visual de decomposição em fatores primos](https://s4.static.brasilescola.uol.com.br/be/2022/08/matematica-do-zero-decomposicao-em-fatores-primos.jpg)
+
+_Imagem: [Brasil Escola](https://brasilescola.uol.com.br/matematica/decomposicao-um-numero-fatores-primos.htm)._
+
 Os números `2`, `3` e `5` são primos. A forma com potências deixa claro quantas vezes cada fator primo aparece.
 
 ## Como encontrar os divisores
