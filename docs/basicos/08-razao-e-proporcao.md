@@ -20,6 +20,44 @@ Multiplicar ou dividir os dois termos de uma razão pelo mesmo número não alte
 
 Simplificar uma razão é escrever uma fração equivalente com os menores números inteiros possíveis. No exemplo acima, `12/18` simplificada é `2/3`.
 
+### Razões em misturas
+
+Ao juntar misturas, some separadamente o volume de cada componente. Não basta somar ou tirar a média das razões.
+
+Uma mistura tem razão entre as substâncias A e B de `2/3`. Outra tem razão `1/2`. Se juntarmos 20 L da primeira mistura com 15 L da segunda, qual será a razão final entre A e B?
+
+Na primeira mistura, há 2 partes de A e 3 partes de B, totalizando 5 partes. Na segunda, há 1 parte de A e 2 partes de B, totalizando 3 partes.
+
+```text
+Primeira mistura (20 L):
+A = 20 × 2/5 = 8 L
+B = 20 × 3/5 = 12 L
+
+Segunda mistura (15 L):
+A = 15 × 1/3 = 5 L
+B = 15 × 2/3 = 10 L
+
+Totais:
+A = 8 + 5 = 13 L
+B = 12 + 10 = 22 L
+Razão final A/B = 13/22
+```
+
+Portanto, a razão final entre A e B é `13/22`.
+
+### Encontrando os volumes a partir da razão
+
+Uma mistura deve ter razão A:B igual a `4/5` e volume total de 45 L. Qual deve ser o volume de cada componente?
+
+A razão tem `4 + 5 = 9` partes ao todo. Cada parte corresponde a `45/9 = 5 L`:
+
+```text
+A = 4 × 5 = 20 L
+B = 5 × 5 = 25 L
+```
+
+Assim, são necessários 20 L de A e 25 L de B. A razão `4/5`, sem informar o volume total ou outra quantidade, não determina volumes únicos: qualquer par proporcional, como 4 L e 5 L ou 8 L e 10 L, mantém essa razão.
+
 ## Proporção
 
 Proporção é a igualdade entre duas razões.
