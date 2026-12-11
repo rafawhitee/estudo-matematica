@@ -47,16 +47,16 @@ Portanto, a razão final entre A e B é `13/22`.
 
 ### Encontrando os volumes a partir da razão
 
-Uma mistura deve ter razão A:B igual a `4/5` e volume total de 45 L. Qual deve ser o volume de cada componente?
+Uma mistura deve ter razão A:B igual a `4/5`. Como representar os volumes dos componentes sem conhecer o volume total?
 
-A razão tem `4 + 5 = 9` partes ao todo. Cada parte corresponde a `45/9 = 5 L`:
+A razão indica que, para cada 4 partes de A, há 5 partes de B. Se cada parte tiver volume `x`, então:
 
 ```text
-A = 4 × 5 = 20 L
-B = 5 × 5 = 25 L
+A = 4x
+B = 5x
 ```
 
-Assim, são necessários 20 L de A e 25 L de B. A razão `4/5`, sem informar o volume total ou outra quantidade, não determina volumes únicos: qualquer par proporcional, como 4 L e 5 L ou 8 L e 10 L, mantém essa razão.
+Por exemplo, escolhendo `x = 1 L`, temos 4 L de A e 5 L de B. Escolhendo `x = 2 L`, temos 8 L de A e 10 L de B. Sem o volume total ou outra quantidade, a razão não determina volumes únicos; ela define apenas a proporção entre eles.
 
 ## Proporção
 
